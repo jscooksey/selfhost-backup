@@ -12,7 +12,7 @@ services:
       - PUID=1000
       - PGID=1000
       - TZ=Australia/Sydney
-      - SETTINGS_ENCRYPTION_KEY=123456abcdef
+      - SETTINGS_ENCRYPTION_KEY=${SETTINGS_ENCRYPTION_KEY:?Set SETTINGS_ENCRYPTION_KEY in Dockhand before deploying}
     volumes:
       - /etc/localtime:/etc/localtime:ro
       - backup_config:/config
